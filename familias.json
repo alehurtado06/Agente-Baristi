@@ -51,9 +51,9 @@
   "familia": "Bagel / comida",
   "unidades": 55,
   "venta": 5299.0,
-  "costo_insumos": 1760.0,
-  "utilidad_antes_publicidad": 1168.78,
-  "margen_pct": 22.1
+  "costo_insumos": 1918.28,
+  "utilidad_antes_publicidad": 1010.5,
+  "margen_pct": 19.1
  },
  {
   "familia": "Chocolate",

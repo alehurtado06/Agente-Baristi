@@ -3,7 +3,7 @@
   "competidor": "Baristi (tus precios promedio)",
   "zona": "Todas",
   "posicion": "tu cadena",
-  "promo": "Rosarito (Tijuana): 30% en artículos seleccionados (Cafruccino Mexican Oreo $165→$115.50, Cafruccino Chai Frappé $140→$98, smoothies Fresas con Crema y Lavanda Moras) y 20% en el resto de smoothies (Mango, Fresa, Piña Colada, Tropicales, etc.); la categoría la muestra como \"30% en artículos seleccionados\". Ya no aparece \"Ahorra $40 gastando más de $299\" (sin cambios: no apareció en la categoría al revisar) (sin cambios: la categoría muestra la tienda como \"No disponible de momento\" al revisar); Pacífico: La categoría de Rosarito hoy lista Baristi Pacífico sin etiqueta de promo visible (no se abrió su página; las promos anteriores — 2x1 en Americano Frío y 10% en pedidos de $199+ — no se pudieron confirmar) (sin cambios: no confirmado)",
+  "promo": "Pacífico: Sin promo visible en la categoría de Rosarito (abre 7:00 a.m., pedidos programados); la anterior 'Ahorra $60 gastando +$160' no aparece hoy; Rosarito (Tijuana): No disponible de momento al revisar; sin promo visible",
   "latte": null,
   "frappe": null
  },
@@ -11,7 +11,7 @@
   "competidor": "CAFFENIO (Agua Caliente, Vía Poniente, Elías Calles, Bellas Artes)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "económico ($)",
-  "promo": "30% en frappés Rockaccino (clásico, Nutella, Biscoff, Pistache, Carajillo, Proteína, sabor Pan de Muerto), Kfreeze y brownie; terminó el 25% en lattes/capuccino Pan de Muerto",
+  "promo": "Sin artículos con descuento visibles hoy (precio completo); la categoría muestra 30% en Elías Calles, Bellas Artes y Vía Poniente",
   "latte": 73,
   "frappe": 76
  },
@@ -19,7 +19,7 @@
   "competidor": "CAFFENIO (Floresta, Rosarito Libre, Jibarito)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "económico ($)",
-  "promo": "30% en frappés Rockaccino (clásico, Nutella, Biscoff, Pistache, Carajillo, Proteína, sabor Pan de Muerto), Kfreeze y brownie; terminó el 25% en lattes/capuccino Pan de Muerto",
+  "promo": "30% en Rockaccino (clásico, Nutella, Biscoff, Carajillo, Pistache, Proteína, Pan de Muerto), Kfreeze y brownie; la categoría muestra 30% en Floresta, Jibarito y Rosarito Libre (Vista Río: sin 2x1 de Pan de Muerto visible hoy)",
   "latte": 73,
   "frappe": 76
  },
@@ -27,7 +27,7 @@
   "competidor": "Starbucks (Camino Real, Vía Rápida, Terán)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "medio ($$)",
-  "promo": "2x1 (\"Compra 1, obtén 1 sin costo\") en bebidas de temporada: Caramel Brulée Latte/Frappuccino ($119/$124), Toffee Nut Latte/Frappuccino, Merry Latte/Frappuccino ($114/$124); 30% en Caramel Macchiato (caliente y helado), Latte Helado ($94→$65.80), Caramel Frappuccino y combos (Working Lunch, Latte Lunch, Pastel con Latte); la categoría muestra \"Promoción de 2x1\" en las sucursales",
+  "promo": "30% en Caramel Macchiato (caliente y helado), Flat White, Espresso Americano, Frappuccino Caramel y Mocha, Shaken Espressos (Avellana, Brown Sugar), Refreshers/Pink Drink, café del día y combos (Working Lunch); Latte Lunch $219 exclusivo; el 2x1 de Merry/Caramel Brulée no aparece hoy en la categoría ni en el texto leído (sin confirmar); Pink Drink y Mango Dragonfruit Refresher también 30%",
   "latte": 94,
   "frappe": 109
  },
@@ -35,7 +35,7 @@
   "competidor": "Starbucks (Plaza Pacífico, Rosarito, Las Alondras)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "medio ($$)",
-  "promo": "2x1 (\"Compra 1, obtén 1 sin costo\") en bebidas de temporada: Caramel Brulée Latte/Frappuccino ($119/$124), Toffee Nut Latte/Frappuccino, Merry Latte/Frappuccino ($114/$124); 30% en Caramel Macchiato (caliente y helado), Latte Helado ($94→$65.80), Caramel Frappuccino y combos (Working Lunch, Latte Lunch, Pastel con Latte); la categoría muestra \"Promoción de 2x1\" en las sucursales",
+  "promo": "30% en Caramel Macchiato (caliente y helado), Flat White, Espresso Americano, Frappuccino Caramel y Mocha, Shaken Espressos (Avellana, Brown Sugar), Refreshers/Pink Drink, café del día y combos (Working Lunch); Latte Lunch $219 exclusivo; Vía Rápida confirmada con 30% hoy; sin 2x1 visible; categoría muestra 30% en Plaza Pacífico, Las Alondras y Rosarito",
   "latte": 94,
   "frappe": 109
  },
@@ -43,7 +43,7 @@
   "competidor": "Café de la Flor (Pacífico)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "premium ($$$$)",
-  "promo": "25% en Combo Sopa de Tortilla + Limonada ($245→$184) y Sopa de Tortilla ($150→$112.50); 19% en Combo Chilaquiles + Limonada ($245→$199); 15% en Enchiladas de Pollo ($230→$195.50); la categoría lo resume como \"15% en artículos seleccionados\". Bebidas a precio completo",
+  "promo": "Sin descuentos visibles hoy (Combo Chilaquiles + Limonada y Combo Sopa de Tortilla + Limonada a $245 precio completo; antes 19%/25%)",
   "latte": 105,
   "frappe": 145
  },
@@ -51,7 +51,7 @@
   "competidor": "Blue Luna (Pacífico, Santa Fe)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "alto ($$$)",
-  "promo": "15% en latte helado (16oz), latte grande (20oz), sándwiches y limonada cold brew; 25% en Combo Eats bagel o pollo + americano (20oz); 24% en Combo Lunes ($314→$238); la categoría de Rosarito muestra \"$90 en artículos seleccionados\" para Barcelona",
+  "promo": "Sin descuentos visibles en la página de la tienda (Combo Eats bagel+americano $239 a precio completo); la categoría de Rosarito muestra 15% en Blue Luna Barcelona",
   "latte": 101,
   "frappe": 120
  },
@@ -59,7 +59,7 @@
   "competidor": "Nómada Coffee Crew",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "independiente",
-  "promo": "25% en lattes (natural caliente y frío, vainilla caliente, butterscotch frío)",
+  "promo": "Sin artículos con descuento visibles hoy (sin cambios)",
   "latte": 80,
   "frappe": 140
  },
@@ -67,7 +67,7 @@
   "competidor": "Carlota's Cafe & Deli (Rosarito, Calle Ensenada)",
   "zona": "Rosarito (Tijuana), Pacífico",
   "posicion": "independiente",
-  "promo": "30% en artículos seleccionados (latte, waffles, crepas, hamburguesa sencilla)",
+  "promo": "Sin descuento visible en la página de la tienda (precio completo); la categoría ya no la muestra con promo",
   "latte": 87.2,
   "frappe": 98.1
  },
@@ -75,7 +75,7 @@
   "competidor": "D'volada Café (Díaz Ordaz)",
   "zona": "Macroplaza, Etu (Tijuana)",
   "posicion": "económico ($)",
-  "promo": "30% en artículos seleccionados: Frappé Oreo ($100→$70) y bagel d'Pollo ($108→$75.60); lattes a precio completo",
+  "promo": "Sin artículos con descuento visibles hoy (sin cambios) (precio completo)",
   "latte": 90,
   "frappe": 90
  },
@@ -83,7 +83,7 @@
   "competidor": "Náufrago Café (Leos Montoya)",
   "zona": "Macroplaza, Etu (Tijuana)",
   "posicion": "independiente",
-  "promo": "25% en latte natural, latte de vainilla y espresso americano; 30% en Pumpkin Spice Latte y repostería (galletas, panqué de naranja) (sin cambios: la página no cargó al revisar)",
+  "promo": "25% en latte natural; 30% en espresso americano y latte de vainilla; 30% en galleta chocochispas; 30% en pedidos de $250 o más; Happy Hour de 2 a 5 p.m.; Biscoff sin descuento ($80)",
   "latte": 95,
   "frappe": null
  },
@@ -91,7 +91,7 @@
   "competidor": "D'volada Café (Díaz Ordaz, La Joya)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "económico ($)",
-  "promo": "30% en artículos seleccionados: Frappé Oreo ($100→$70) y bagel d'Pollo ($108→$75.60); lattes a precio completo",
+  "promo": "Sin artículos con descuento visibles hoy (sin cambios) (precio completo)",
   "latte": 90,
   "frappe": 90
  },
@@ -99,8 +99,16 @@
   "competidor": "Náufrago Café (Leos Montoya)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "independiente",
-  "promo": "25% en Latte Natural, Latte de Vainilla y Espresso Americano; 30% en Pumpkin Spice Latte y galletas/panqué (sin cambios: la página no cargó al revisar)",
+  "promo": "25% en latte natural; 30% en espresso americano y latte de vainilla; 30% en galleta chocochispas; 30% en pedidos de $250 o más; Happy Hour de 2 a 5 p.m.; Biscoff sin descuento ($80)",
   "latte": 95,
+  "frappe": null
+ },
+ {
+  "competidor": "King's Court Coffee (Tijuana)",
+  "zona": "Etu (Tijuana), Macroplaza",
+  "posicion": "sin datos",
+  "promo": "40% en artículos seleccionados (visto en la categoría de Tijuana el 22-nov; hoy no apareció en la página 1; sin precios)",
+  "latte": null,
   "frappe": null
  }
 ]
