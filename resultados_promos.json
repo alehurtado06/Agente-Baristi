@@ -24,21 +24,10 @@
   "cambio_ticket_pct": 10.3,
   "cambio_venta_pct": -26.5,
   "producto": {
+   "estado": "sin historial antes de la promo",
    "patrones": [
     "galleta zanahoria"
-   ],
-   "antes": {
-    "unidades_dia": 0.4,
-    "venta_dia": 20.0,
-    "utilidad_dia": 3.8
-   },
-   "durante": {
-    "unidades_dia": 0.27,
-    "venta_dia": 14.67,
-    "utilidad_dia": 3.27
-   },
-   "cambio_unidades_pct": -32.5,
-   "cambio_utilidad_pct": -13.9
+   ]
   }
  },
  {
@@ -66,21 +55,10 @@
   "cambio_ticket_pct": -12.3,
   "cambio_venta_pct": -24.5,
   "producto": {
+   "estado": "sin historial antes de la promo",
    "patrones": [
     "^combo parejas"
-   ],
-   "antes": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "durante": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "cambio_unidades_pct": null,
-   "cambio_utilidad_pct": null
+   ]
   }
  },
  {
@@ -108,21 +86,10 @@
   "cambio_ticket_pct": -1.8,
   "cambio_venta_pct": -8.7,
   "producto": {
+   "estado": "sin historial antes de la promo",
    "patrones": [
     "^cafruccino"
-   ],
-   "antes": {
-    "unidades_dia": 1.2,
-    "venta_dia": 169.93,
-    "utilidad_dia": 46.61
-   },
-   "durante": {
-    "unidades_dia": 1.13,
-    "venta_dia": 159.73,
-    "utilidad_dia": 45.34
-   },
-   "cambio_unidades_pct": -5.8,
-   "cambio_utilidad_pct": -2.7
+   ]
   }
  },
  {
@@ -150,21 +117,10 @@
   "cambio_ticket_pct": -19.5,
   "cambio_venta_pct": -32.9,
   "producto": {
+   "estado": "sin historial antes de la promo",
    "patrones": [
     "^cafruccino"
-   ],
-   "antes": {
-    "unidades_dia": 1.47,
-    "venta_dia": 214.0,
-    "utilidad_dia": 56.66
-   },
-   "durante": {
-    "unidades_dia": 0.67,
-    "venta_dia": 100.0,
-    "utilidad_dia": 29.18
-   },
-   "cambio_unidades_pct": -54.4,
-   "cambio_utilidad_pct": -48.5
+   ]
   }
  },
  {
@@ -241,5 +197,45 @@
   "cambio_pedidos_pct": 122.0,
   "cambio_ticket_pct": 6.1,
   "cambio_venta_pct": 135.8
+ },
+ {
+  "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
+  "tienda": "Baristi Etu (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-11-27",
+  "hasta": "2026-11-30",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "todos",
+  "desde": "2026-11-27",
+  "hasta": "2026-11-30",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
+  "tienda": "Baristi Pacífico",
+  "segmento": "todos",
+  "desde": "2026-11-27",
+  "hasta": "2026-11-30",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-11-27",
+  "hasta": "2026-11-30",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
  }
 ]
