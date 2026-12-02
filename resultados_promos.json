@@ -7,22 +7,28 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 15,
+  "dias": 22,
   "antes": {
-   "dias": 15,
-   "pedidos_dia": 3.6,
-   "venta_dia": 872.13,
-   "ticket": 242.26
+   "dias": 22,
+   "pedidos_dia": 4.14,
+   "venta_dia": 987.09,
+   "ticket": 238.64
   },
   "durante": {
-   "dias": 15,
-   "pedidos_dia": 2.4,
-   "venta_dia": 641.3,
-   "ticket": 267.21
+   "dias": 22,
+   "pedidos_dia": 2.14,
+   "venta_dia": 552.71,
+   "ticket": 258.71
   },
-  "cambio_pedidos_pct": -33.3,
-  "cambio_ticket_pct": 10.3,
-  "cambio_venta_pct": -26.5
+  "cambio_pedidos_pct": -48.3,
+  "cambio_ticket_pct": 8.4,
+  "cambio_venta_pct": -44.0,
+  "producto": {
+   "estado": "sin historial antes de la promo",
+   "patrones": [
+    "galleta zanahoria"
+   ]
+  }
  },
  {
   "promo": "Combo pareja: 2 lattes + 1 postre por $209",
@@ -32,22 +38,28 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 15,
+  "dias": 22,
   "antes": {
-   "dias": 15,
-   "pedidos_dia": 2.87,
-   "venta_dia": 685.2,
-   "ticket": 239.02
+   "dias": 22,
+   "pedidos_dia": 3.18,
+   "venta_dia": 748.59,
+   "ticket": 235.27
   },
   "durante": {
-   "dias": 15,
-   "pedidos_dia": 2.47,
-   "venta_dia": 517.05,
-   "ticket": 209.61
+   "dias": 22,
+   "pedidos_dia": 1.77,
+   "venta_dia": 369.51,
+   "ticket": 208.44
   },
-  "cambio_pedidos_pct": -13.9,
-  "cambio_ticket_pct": -12.3,
-  "cambio_venta_pct": -24.5
+  "cambio_pedidos_pct": -44.3,
+  "cambio_ticket_pct": -11.4,
+  "cambio_venta_pct": -50.6,
+  "producto": {
+   "estado": "sin historial antes de la promo",
+   "patrones": [
+    "^combo parejas"
+   ]
+  }
  },
  {
   "promo": "15% en cafruccinos",
@@ -57,22 +69,28 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 15,
+  "dias": 22,
   "antes": {
-   "dias": 15,
-   "pedidos_dia": 2.87,
-   "venta_dia": 679.27,
-   "ticket": 236.95
+   "dias": 22,
+   "pedidos_dia": 2.91,
+   "venta_dia": 720.59,
+   "ticket": 247.7
   },
   "durante": {
-   "dias": 15,
-   "pedidos_dia": 2.67,
-   "venta_dia": 620.39,
-   "ticket": 232.65
+   "dias": 22,
+   "pedidos_dia": 2.18,
+   "venta_dia": 494.81,
+   "ticket": 226.79
   },
-  "cambio_pedidos_pct": -7.0,
-  "cambio_ticket_pct": -1.8,
-  "cambio_venta_pct": -8.7
+  "cambio_pedidos_pct": -25.1,
+  "cambio_ticket_pct": -8.4,
+  "cambio_venta_pct": -31.3,
+  "producto": {
+   "estado": "sin historial antes de la promo",
+   "patrones": [
+    "^cafruccino"
+   ]
+  }
  },
  {
   "promo": "15% en cafruccinos",
@@ -82,22 +100,28 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 15,
+  "dias": 22,
   "antes": {
-   "dias": 15,
-   "pedidos_dia": 2.0,
-   "venta_dia": 648.07,
-   "ticket": 324.03
+   "dias": 22,
+   "pedidos_dia": 1.86,
+   "venta_dia": 598.64,
+   "ticket": 321.22
   },
   "durante": {
-   "dias": 15,
-   "pedidos_dia": 1.67,
-   "venta_dia": 434.93,
-   "ticket": 260.96
+   "dias": 22,
+   "pedidos_dia": 1.32,
+   "venta_dia": 361.94,
+   "ticket": 274.58
   },
-  "cambio_pedidos_pct": -16.5,
-  "cambio_ticket_pct": -19.5,
-  "cambio_venta_pct": -32.9
+  "cambio_pedidos_pct": -29.0,
+  "cambio_ticket_pct": -14.5,
+  "cambio_venta_pct": -39.5,
+  "producto": {
+   "estado": "sin historial antes de la promo",
+   "patrones": [
+    "^cafruccino"
+   ]
+  }
  },
  {
   "promo": "2x1 (Buy 1, get 1) en artículos seleccionados, visto en Uber el 15 nov",
@@ -107,22 +131,22 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 11,
+  "dias": 18,
   "antes": {
-   "dias": 11,
-   "pedidos_dia": 2.27,
-   "venta_dia": 537.91,
-   "ticket": 236.68
+   "dias": 18,
+   "pedidos_dia": 2.72,
+   "venta_dia": 614.17,
+   "ticket": 225.61
   },
   "durante": {
-   "dias": 11,
-   "pedidos_dia": 3.27,
-   "venta_dia": 874.5,
-   "ticket": 267.21
+   "dias": 18,
+   "pedidos_dia": 2.61,
+   "venta_dia": 675.53,
+   "ticket": 258.71
   },
-  "cambio_pedidos_pct": 44.1,
-  "cambio_ticket_pct": 12.9,
-  "cambio_venta_pct": 62.6
+  "cambio_pedidos_pct": -4.0,
+  "cambio_ticket_pct": 14.7,
+  "cambio_venta_pct": 10.0
  },
  {
   "promo": "10% de descuento en compras de más de $199, visto en Uber el 15 nov",
@@ -132,22 +156,22 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 11,
+  "dias": 18,
   "antes": {
-   "dias": 11,
-   "pedidos_dia": 1.45,
-   "venta_dia": 486.91,
-   "ticket": 334.75
+   "dias": 18,
+   "pedidos_dia": 1.5,
+   "venta_dia": 505.06,
+   "ticket": 336.7
   },
   "durante": {
-   "dias": 11,
-   "pedidos_dia": 2.27,
-   "venta_dia": 593.08,
-   "ticket": 260.96
+   "dias": 18,
+   "pedidos_dia": 1.61,
+   "venta_dia": 442.37,
+   "ticket": 274.58
   },
-  "cambio_pedidos_pct": 56.6,
-  "cambio_ticket_pct": -22.0,
-  "cambio_venta_pct": 21.8
+  "cambio_pedidos_pct": 7.3,
+  "cambio_ticket_pct": -18.4,
+  "cambio_venta_pct": -12.4
  },
  {
   "promo": "10% de descuento en compras de más de $199, visto en Uber el 15 nov",
@@ -157,22 +181,22 @@
   "hasta": "",
   "origen": "equipo",
   "estado": "activa",
-  "dias": 11,
+  "dias": 18,
   "antes": {
-   "dias": 11,
-   "pedidos_dia": 1.64,
-   "venta_dia": 358.82,
-   "ticket": 219.28
+   "dias": 18,
+   "pedidos_dia": 2.28,
+   "venta_dia": 552.94,
+   "ticket": 242.76
   },
   "durante": {
-   "dias": 11,
-   "pedidos_dia": 3.64,
-   "venta_dia": 845.99,
-   "ticket": 232.65
+   "dias": 18,
+   "pedidos_dia": 2.67,
+   "venta_dia": 604.77,
+   "ticket": 226.79
   },
-  "cambio_pedidos_pct": 122.0,
-  "cambio_ticket_pct": 6.1,
-  "cambio_venta_pct": 135.8
+  "cambio_pedidos_pct": 17.1,
+  "cambio_ticket_pct": -6.6,
+  "cambio_venta_pct": 9.4
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -181,8 +205,40 @@
   "desde": "2026-11-27",
   "hasta": "2026-11-30",
   "origen": "equipo",
-  "estado": "en observación",
-  "dias": 0
+  "estado": "terminada",
+  "dias": 4,
+  "antes": {
+   "dias": 4,
+   "pedidos_dia": 3.75,
+   "venta_dia": 968.8,
+   "ticket": 258.35
+  },
+  "durante": {
+   "dias": 4,
+   "pedidos_dia": 1.75,
+   "venta_dia": 349.65,
+   "ticket": 199.8
+  },
+  "cambio_pedidos_pct": -53.3,
+  "cambio_ticket_pct": -22.7,
+  "cambio_venta_pct": -63.9,
+  "producto": {
+   "patrones": [
+    "^combo pareja"
+   ],
+   "antes": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "durante": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "cambio_unidades_pct": null,
+   "cambio_utilidad_pct": null
+  }
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -191,8 +247,40 @@
   "desde": "2026-11-27",
   "hasta": "2026-11-30",
   "origen": "equipo",
-  "estado": "en observación",
-  "dias": 0
+  "estado": "terminada",
+  "dias": 4,
+  "antes": {
+   "dias": 4,
+   "pedidos_dia": 2.25,
+   "venta_dia": 573.39,
+   "ticket": 254.84
+  },
+  "durante": {
+   "dias": 4,
+   "pedidos_dia": 0.25,
+   "venta_dia": 30.05,
+   "ticket": 120.2
+  },
+  "cambio_pedidos_pct": -88.9,
+  "cambio_ticket_pct": -52.8,
+  "cambio_venta_pct": -94.8,
+  "producto": {
+   "patrones": [
+    "^combo pareja"
+   ],
+   "antes": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "durante": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "cambio_unidades_pct": null,
+   "cambio_utilidad_pct": null
+  }
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -201,8 +289,40 @@
   "desde": "2026-11-27",
   "hasta": "2026-11-30",
   "origen": "equipo",
-  "estado": "en observación",
-  "dias": 0
+  "estado": "terminada",
+  "dias": 4,
+  "antes": {
+   "dias": 4,
+   "pedidos_dia": 3.5,
+   "venta_dia": 791.62,
+   "ticket": 226.18
+  },
+  "durante": {
+   "dias": 4,
+   "pedidos_dia": 0.25,
+   "venta_dia": 63.22,
+   "ticket": 252.88
+  },
+  "cambio_pedidos_pct": -92.9,
+  "cambio_ticket_pct": 11.8,
+  "cambio_venta_pct": -92.0,
+  "producto": {
+   "patrones": [
+    "^combo pareja"
+   ],
+   "antes": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "durante": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "cambio_unidades_pct": null,
+   "cambio_utilidad_pct": null
+  }
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -211,7 +331,39 @@
   "desde": "2026-11-27",
   "hasta": "2026-11-30",
   "origen": "equipo",
-  "estado": "en observación",
-  "dias": 0
+  "estado": "terminada",
+  "dias": 4,
+  "antes": {
+   "dias": 4,
+   "pedidos_dia": 1.75,
+   "venta_dia": 378.36,
+   "ticket": 216.21
+  },
+  "durante": {
+   "dias": 4,
+   "pedidos_dia": 0.5,
+   "venta_dia": 135.04,
+   "ticket": 270.08
+  },
+  "cambio_pedidos_pct": -71.4,
+  "cambio_ticket_pct": 24.9,
+  "cambio_venta_pct": -64.3,
+  "producto": {
+   "patrones": [
+    "^combo pareja"
+   ],
+   "antes": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "durante": {
+    "unidades_dia": 0.0,
+    "venta_dia": 0.0,
+    "utilidad_dia": 0.0
+   },
+   "cambio_unidades_pct": null,
+   "cambio_utilidad_pct": null
+  }
  }
 ]
