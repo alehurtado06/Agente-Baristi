@@ -49390,5 +49390,61 @@
   "aprobadas": 1,
   "bloqueadas": 1,
   "whatsapp_enviado": false
+ },
+ {
+  "corrida": "2026-12-03T11:00:50-08:00|Baristi Etu (Tijuana)",
+  "corrida_at": "2026-12-03T11:00:50-08:00",
+  "hora_negocio": "2026-12-03 11:00",
+  "simulada": false,
+  "tienda": "Baristi Etu (Tijuana)",
+  "bloque": "Valle Mañana (Hora Muerta)",
+  "motor": "claude",
+  "modo": "propose",
+  "propuestas": 2,
+  "aprobadas": 1,
+  "bloqueadas": 1,
+  "whatsapp_enviado": false
+ },
+ {
+  "corrida": "2026-12-03T11:01:16-08:00|Baristi Macroplaza",
+  "corrida_at": "2026-12-03T11:01:16-08:00",
+  "hora_negocio": "2026-12-03 11:00",
+  "simulada": false,
+  "tienda": "Baristi Macroplaza",
+  "bloque": "Valle Mañana (Hora Muerta)",
+  "motor": "claude",
+  "modo": "propose",
+  "propuestas": 3,
+  "aprobadas": 1,
+  "bloqueadas": 2,
+  "whatsapp_enviado": false
+ },
+ {
+  "corrida": "2026-12-03T11:01:30-08:00|Baristi Pacífico",
+  "corrida_at": "2026-12-03T11:01:30-08:00",
+  "hora_negocio": "2026-12-03 11:00",
+  "simulada": false,
+  "tienda": "Baristi Pacífico",
+  "bloque": "Valle Mañana (Hora Muerta)",
+  "motor": "claude",
+  "modo": "propose",
+  "propuestas": 2,
+  "aprobadas": 0,
+  "bloqueadas": 2,
+  "whatsapp_enviado": false
+ },
+ {
+  "corrida": "2026-12-03T11:01:52-08:00|Baristi Rosarito (Tijuana)",
+  "corrida_at": "2026-12-03T11:01:52-08:00",
+  "hora_negocio": "2026-12-03 11:00",
+  "simulada": false,
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "bloque": "Valle Mañana (Hora Muerta)",
+  "motor": "claude",
+  "modo": "propose",
+  "propuestas": 2,
+  "aprobadas": 2,
+  "bloqueadas": 0,
+  "whatsapp_enviado": false
  }
 ]
