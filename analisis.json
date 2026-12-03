@@ -1,25 +1,25 @@
 [
  {
   "tienda": "Baristi Etu (Tijuana)",
-  "corrida_at": "2026-12-03T12:00:38-08:00",
+  "corrida_at": "2026-12-03T12:30:38-08:00",
   "resumen": "Estrategia por reglas (Valle Mañana (Hora Muerta))",
   "respuesta_competencia": "Sin análisis IA (modo reglas)"
  },
  {
   "tienda": "Baristi Macroplaza",
-  "corrida_at": "2026-12-03T12:00:39-08:00",
+  "corrida_at": "2026-12-03T12:30:38-08:00",
   "resumen": "Jueves 11:00 en Valle Mañana, nublado a 18.6°C: el cliente quiere algo caliente y reconfortante, y las oficinas piden algo para compartir. Autocrítica: el 'Chocolate caliente $85' se repitió 66 veces (46 inactivos y 20 nuevos), así que lo dejo descansar y no lo duplico. '2 lattes + postre $199' se bloqueó 7 veces por pasar el 20% de descuento máximo, y no lo repito. 'Café para dos $229' se aprobó 40 veces con 30.6% de margen, así que lo mantengo como ancla de ticket. Hay dos promos nuevas: Chai latte a $92, que sigue la regla de 10% bajo la competencia y es un producto que no usé en el historial, y un combo de chocolate con pay de limón, que sube el ticket con 38.5% de margen y no usa productos de costo alto. No promociono bagel salado ni galleta de zanahoria, aunque hay merma, porque su costo pasa del 30% y la guía indica que mi precio está 23% abajo del comparable. Conviene subir el bagel salado a $100 en vez de rebajarlo. No hay promo en cafruccinos: estoy muy arriba de la competencia en Etu/Macroplaza, y la promo propia activa de 15% en cafruccinos podría perder dinero en los de costo alto (Oreo mint, Mexican Oreo, Almond), así que conviene revisarla. La promo de 10% en compras de más de $199 sigue activa y no se duplica. Oportunidad en evaluación: los bagels de proteína, cuando entren al menú.",
   "respuesta_competencia": "Contra Starbucks (30% en chocolates, Latte Lunch $219 o $153 con descuento) respondemos con combos de valor y no con descuentos de 30% que nos dejan bajo costo: Café para Dos a $229 y Chocolate + pay a $135. Contra D'volada y Nómada (chai a $98-$100, lattes con 25%), nuestro Chai a $92 queda por debajo sin pasar del 30% de costo. No igualamos a Náufrago (30% en latte de vainilla) ni a Caffenio en lattes, porque con la comisión de Uber perderíamos margen; ahí competimos con combos."
  },
  {
   "tienda": "Baristi Pacífico",
-  "corrida_at": "2026-12-03T12:00:39-08:00",
+  "corrida_at": "2026-12-03T12:30:39-08:00",
   "resumen": "Estrategia por reglas (Valle Mañana (Hora Muerta))",
   "respuesta_competencia": "Sin análisis IA (modo reglas)"
  },
  {
   "tienda": "Baristi Rosarito (Tijuana)",
-  "corrida_at": "2026-12-03T12:00:39-08:00",
+  "corrida_at": "2026-12-03T12:30:39-08:00",
   "resumen": "Jueves 11:00, valle de mañana, nublado y 19°C: la gente busca algo caliente o un antojo ligero, y el pedido de Rosarito es de ticket bajo. Autocrítica: 'Café para dos' se bloqueó 5 veces por margen, así que no lo repito. Los combos con pay de limón sí pasaron (margen 35-45%), pero los repetí muchas veces con Lavanda, Chai té y Chocolate. Hoy cambio a Smoothie Mango y Maui mocha, ambos con buen margen. Evito Galletas (agotadas) y bagels (sin promo posible por costo). No promociono cafruccinos porque ya hay 15% activo y el costo supera 48% del ingreso neto. Los $134 de la guía fallan esa regla de ingreso. Tampoco duplico el 10% en compras de más de $199. Precios: conviene subir Matcha latte caliente a $108, Chai latte caliente a $104 y los cafruccinos mocha a $153, porque estoy más de 10% abajo del comparable. Cada combo deja el costo por debajo de 30% del precio y de 48% del ingreso neto.",
   "respuesta_competencia": "Contra Starbucks, Carlota's y Caffenio (30% en artículos sueltos) no igualo descuentos porque Uber se queda cerca de 35-45% y nos dejarían bajo costo. Contra Blue Luna y Café de la Flor (premium, sin descuento en bebidas) respondo con combos armados de bebida de especialidad + pay de limón a precio redondo. Es un formato que ellos no ofrecen y aprovecha el ticket más alto."
  }
