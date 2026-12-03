@@ -273,5 +273,105 @@
   "cambio_pedidos_pct": -71.4,
   "cambio_ticket_pct": 24.9,
   "cambio_venta_pct": -64.3
+ },
+ {
+  "promo": "Chai latte caliente $92 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Etu (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Chocolate caliente + Pay de limón $135 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Chai té + Galleta de zanahoria $129 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Lavanda Moras + Pay de limón $165 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Pacífico",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Chocolate caliente + Pay de limón $139 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Pacífico",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Chocolate caliente + Pay de limón $129 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "2 smoothies Lavanda Moras $239 (promo lluvia, solo hoy 2026-12-02)",
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Pausa para Dos: 2 lattes + postre $239 (promo del día, solo hoy 2026-12-02)",
+  "tienda": "Baristi Etu (Tijuana)",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Antojo de Tarde Lavanda: smoothie Lavanda Moras + Pay $169 (promo del día, solo hoy 2026-12-02)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
+ },
+ {
+  "promo": "Pausa de Té y Galleta $139 (promo del día, solo hoy 2026-12-02)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "todos",
+  "desde": "2026-12-02",
+  "hasta": "2026-12-02",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 1
  }
 ]
