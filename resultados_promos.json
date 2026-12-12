@@ -22,13 +22,7 @@
   },
   "cambio_pedidos_pct": -48.3,
   "cambio_ticket_pct": 8.4,
-  "cambio_venta_pct": -44.0,
-  "producto": {
-   "estado": "sin historial antes de la promo",
-   "patrones": [
-    "galleta zanahoria"
-   ]
-  }
+  "cambio_venta_pct": -44.0
  },
  {
   "promo": "Combo pareja: 2 lattes + 1 postre por $209",
@@ -53,13 +47,7 @@
   },
   "cambio_pedidos_pct": -44.3,
   "cambio_ticket_pct": -11.4,
-  "cambio_venta_pct": -50.6,
-  "producto": {
-   "estado": "sin historial antes de la promo",
-   "patrones": [
-    "^combo parejas"
-   ]
-  }
+  "cambio_venta_pct": -50.6
  },
  {
   "promo": "15% en cafruccinos",
@@ -84,13 +72,7 @@
   },
   "cambio_pedidos_pct": -25.1,
   "cambio_ticket_pct": -8.4,
-  "cambio_venta_pct": -31.3,
-  "producto": {
-   "estado": "sin historial antes de la promo",
-   "patrones": [
-    "^cafruccino"
-   ]
-  }
+  "cambio_venta_pct": -31.3
  },
  {
   "promo": "15% en cafruccinos",
@@ -115,13 +97,7 @@
   },
   "cambio_pedidos_pct": -29.0,
   "cambio_ticket_pct": -14.5,
-  "cambio_venta_pct": -39.5,
-  "producto": {
-   "estado": "sin historial antes de la promo",
-   "patrones": [
-    "^cafruccino"
-   ]
-  }
+  "cambio_venta_pct": -39.5
  },
  {
   "promo": "2x1 (Buy 1, get 1) en artículos seleccionados, visto en Uber el 15 nov",
@@ -221,24 +197,7 @@
   },
   "cambio_pedidos_pct": -53.3,
   "cambio_ticket_pct": -22.7,
-  "cambio_venta_pct": -63.9,
-  "producto": {
-   "patrones": [
-    "^combo pareja"
-   ],
-   "antes": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "durante": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "cambio_unidades_pct": null,
-   "cambio_utilidad_pct": null
-  }
+  "cambio_venta_pct": -63.9
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -263,24 +222,7 @@
   },
   "cambio_pedidos_pct": -88.9,
   "cambio_ticket_pct": -52.8,
-  "cambio_venta_pct": -94.8,
-  "producto": {
-   "patrones": [
-    "^combo pareja"
-   ],
-   "antes": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "durante": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "cambio_unidades_pct": null,
-   "cambio_utilidad_pct": null
-  }
+  "cambio_venta_pct": -94.8
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -305,24 +247,7 @@
   },
   "cambio_pedidos_pct": -92.9,
   "cambio_ticket_pct": 11.8,
-  "cambio_venta_pct": -92.0,
-  "producto": {
-   "patrones": [
-    "^combo pareja"
-   ],
-   "antes": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "durante": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "cambio_unidades_pct": null,
-   "cambio_utilidad_pct": null
-  }
+  "cambio_venta_pct": -92.0
  },
  {
   "promo": "Black Friday para dos: $26 de descuento en pedidos de $259 o más (Combo Pareja queda en ~$233). Activada en Uber Eats Manager el 27 nov; sin descuentos dinámicos.",
@@ -347,24 +272,7 @@
   },
   "cambio_pedidos_pct": -71.4,
   "cambio_ticket_pct": 24.9,
-  "cambio_venta_pct": -64.3,
-  "producto": {
-   "patrones": [
-    "^combo pareja"
-   ],
-   "antes": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "durante": {
-    "unidades_dia": 0.0,
-    "venta_dia": 0.0,
-    "utilidad_dia": 0.0
-   },
-   "cambio_unidades_pct": null,
-   "cambio_utilidad_pct": null
-  }
+  "cambio_venta_pct": -64.3
  },
  {
   "promo": "Chai latte caliente $92 (promo lluvia, solo hoy 2026-12-02)",
