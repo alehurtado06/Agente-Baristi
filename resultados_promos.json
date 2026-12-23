@@ -373,5 +373,85 @@
   "origen": "equipo",
   "estado": "en observación",
   "dias": 1
+ },
+ {
+  "promo": "Posada para dos: 2 lattes + postre $229 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Etu (Tijuana)",
+  "segmento": "recurrentes",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Antojo Posada: smoothie Lavanda Moras + pay de limón $185 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Etu (Tijuana)",
+  "segmento": "nuevos",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Posada Lavanda para dos: 2 smoothies Lavanda Moras $240 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "recurrentes",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Chocolate caliente de Posada $85 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Macroplaza",
+  "segmento": "inactivos",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Dulce Posada: Maui mocha + pay de limón $149 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Pacífico",
+  "segmento": "inactivos",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Chai para Dos: 2 chai té calientes $169 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Pacífico",
+  "segmento": "recurrentes",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Posada Chai + Pay: chai latte + pay de limón $149 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "segmento": "recurrentes",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
+ },
+ {
+  "promo": "Chocolate de Posada para dos: 2 chocolates calientes $169 (promo del día, solo hoy 2026-12-23)",
+  "tienda": "Baristi Rosarito (Tijuana)",
+  "segmento": "inactivos",
+  "desde": "2026-12-23",
+  "hasta": "2026-12-23",
+  "origen": "equipo",
+  "estado": "en observación",
+  "dias": 0
  }
 ]
