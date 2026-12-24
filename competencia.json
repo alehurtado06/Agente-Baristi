@@ -3,7 +3,7 @@
   "competidor": "Baristi (tus precios promedio)",
   "zona": "Todas",
   "posicion": "tu cadena",
-  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): Sin descuentos ni promo visibles en la categoría ni en la parte leída de su página (latte caliente $98, latte frío $109.20, americano $74)",
+  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): No apareció en la página 1 de las categorías; se conservan datos anteriores: sin descuentos visibles (latte caliente $98, latte frío $109.20, americano $74)",
   "latte": null,
   "frappe": null
  },
@@ -27,7 +27,7 @@
   "competidor": "Starbucks (Camino Real, Vía Rápida, Terán)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "medio ($$)",
-  "promo": "Bebidas seleccionadas a $59 (48-52%): Caramel Macchiato (caliente y helado), Merry Latte y Frappuccinos Merry, Toffee Nut (caliente, helado, Frappuccino; visto en Vía Rápida), Caramel y Chip Frappuccino, Avellana Shaken Espresso. 30% en Working Lunch ($118.30), Pastel con Latte ($125.30) y Latte Lunch $153.30",
+  "promo": "2x1 (compra 1, obtén 1 sin costo) en Merry Latte (caliente y helado) y Frappuccinos Merry. 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Terminaron las bebidas a $59",
   "latte": 94,
   "frappe": 109
  },
@@ -35,7 +35,7 @@
   "competidor": "Starbucks (Plaza Pacífico, Rosarito, Las Alondras)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "medio ($$)",
-  "promo": "Bebidas seleccionadas a $59 (48-52%): Caramel Macchiato (caliente y helado), Merry Latte y Frappuccinos Merry, Toffee Nut (caliente, helado, Frappuccino; visto en Vía Rápida), Caramel y Chip Frappuccino, Avellana Shaken Espresso. 30% en Working Lunch ($118.30), Pastel con Latte ($125.30) y Latte Lunch $153.30",
+  "promo": "2x1 (compra 1, obtén 1 sin costo) en Merry, Toffee Nut y Caramel Brulée (latte y Frappuccino; visto en Vía Rápida). 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Terminaron las bebidas a $59",
   "latte": 94,
   "frappe": 109
  },
@@ -43,7 +43,7 @@
   "competidor": "Café de la Flor (Pacífico)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "premium ($$$$)",
-  "promo": "Descuentos en tienda: Enchiladas de Pollo 18% ($188.60 de $230), Sopa de Tortilla 18% ($123 de $150), Combo Sopa+Limonada 17% ($202.30 de $245), Combo Chilaquiles+Limonada 13% ($212.80 de $245); categoría Tijuana '$42.70 en artículos seleccionados'; sin descuento visible en bebidas",
+  "promo": "Sin descuentos visibles hoy (precio completo); antes 13-18% en platillos",
   "latte": 105,
   "frappe": 145
  },
@@ -51,7 +51,7 @@
   "competidor": "Blue Luna (Pacífico, Santa Fe)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "alto ($$$)",
-  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano; 24% en Combo Miércoles ($238 de $314); categoría '$64 en artículos seleccionados' (Pacífico y Santa Fe), Barcelona 15%",
+  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano; 21% en Combo Jueves ($238 de $302); categoría '$64 en artículos seleccionados' (Pacífico y Santa Fe), Barcelona 15%",
   "latte": 101,
   "frappe": 120
  },
@@ -102,5 +102,13 @@
   "promo": "No apareció en la página 1 de la categoría de Tijuana; se conservan datos previos (30% en artículos seleccionados, visto el 27-nov)",
   "latte": null,
   "frappe": null
+ },
+ {
+  "competidor": "Mondo Coffee Bar (Col. Madero, Av. Colombia)",
+  "zona": "Etu (Tijuana), Macroplaza",
+  "posicion": "alto ($$$)",
+  "promo": "2x1 (compra 1, obtén 1 sin costo) en Latte de Vainilla ($120); 20% en Latte de Golden Cookie ($88), Mini Marshmallow ($100) y Pastel Japonés Biscoff ($132)",
+  "latte": 105,
+  "frappe": 140
  }
 ]
