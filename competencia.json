@@ -3,7 +3,7 @@
   "competidor": "Baristi (tus precios promedio)",
   "zona": "Todas",
   "posicion": "tu cadena",
-  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): No apareció en la página 1 de las categorías; se conservan datos anteriores: sin descuentos visibles (latte caliente $98, latte frío $109.20, americano $74)",
+  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): Sin precios tachados; combos visibles: 'Posada Chai + Pay' $149 y 'Chocolate de Posada para dos' $169 (ambos dicen 'Solo por hoy'); además Combo Bagel $195 y Combo Pareja $239 (latte caliente $98, americano $74, latte sabor frío $125)",
   "latte": null,
   "frappe": null
  },
@@ -51,7 +51,7 @@
   "competidor": "Blue Luna (Pacífico, Santa Fe)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "alto ($$$)",
-  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano; 21% en Combo Jueves ($238 de $302); categoría '$64 en artículos seleccionados' (Pacífico y Santa Fe), Barcelona 15%",
+  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano. Ya no aparece el Combo Jueves. Categoría de Rosarito: Santa Fe 15%, Barcelona 25%",
   "latte": 101,
   "frappe": 120
  },
@@ -107,7 +107,7 @@
   "competidor": "Mondo Coffee Bar (Col. Madero, Av. Colombia)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "alto ($$$)",
-  "promo": "2x1 (compra 1, obtén 1 sin costo) en Latte de Vainilla ($120); 20% en Latte de Golden Cookie ($88), Mini Marshmallow ($100) y Pastel Japonés Biscoff ($132)",
+  "promo": "20% en Latte de Golden Cookie ($88), Mini Marshmallow ($100), Banana Cheesecake latte ($100) y Rosca de Reyes Nutella ($116). Terminó el 2x1 en Latte de Vainilla",
   "latte": 105,
   "frappe": 140
  }
