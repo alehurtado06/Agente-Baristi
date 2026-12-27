@@ -3,7 +3,7 @@
   "competidor": "Baristi (tus precios promedio)",
   "zona": "Todas",
   "posicion": "tu cadena",
-  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): Sin precios tachados; combos visibles: 'Posada Chai + Pay' $149 y 'Chocolate de Posada para dos' $169 (ambos dicen 'Solo por hoy'); además Combo Bagel $195 y Combo Pareja $239 (latte caliente $98, americano $74, latte sabor frío $125)",
+  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): No apareció en la página 1 de la categoría el 27-dic; se conserva lo visto el 26-dic: Sin precios tachados; combos visibles: 'Posada Chai + Pay' $149 y 'Chocolate de Posada para dos' $169 (ambos dicen 'Solo por hoy'); además Combo Bagel $195 y Combo Pareja $239 (latte caliente $98, americano $74, latte sabor frío $125)",
   "latte": null,
   "frappe": null
  },
@@ -51,7 +51,7 @@
   "competidor": "Blue Luna (Pacífico, Santa Fe)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "alto ($$$)",
-  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano. Ya no aparece el Combo Jueves. Categoría de Rosarito: Santa Fe 15%, Barcelona 25%",
+  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano. Ya no aparece el Combo Jueves. Categoría de Rosarito: Santa Fe 15%, Barcelona 25% (sin cambios: tienda cerrada al revisar)",
   "latte": 101,
   "frappe": 120
  },
@@ -67,7 +67,7 @@
   "competidor": "Carlota's Cafe & Deli (Rosarito, Calle Ensenada)",
   "zona": "Rosarito (Tijuana), Pacífico",
   "posicion": "independiente",
-  "promo": "Sin descuentos visibles hoy (precio completo); antes 30% en artículos seleccionados",
+  "promo": "Sin descuentos visibles hoy (precio completo); antes 30% en artículos seleccionados (sin cambios: tienda cerrada al revisar)",
   "latte": 87.2,
   "frappe": 98.1
  },
@@ -83,7 +83,7 @@
   "competidor": "Náufrago Café (Leos Montoya)",
   "zona": "Macroplaza, Etu (Tijuana)",
   "posicion": "independiente",
-  "promo": "35% en latte natural, latte de vainilla, latte de olla y limonada cold brew; 30% en sándwich de pavo y pesto; 20% en espresso americano; 30% en pedidos de $250 o más; Happy Hour de 2 a 5 p.m.; latte de caramelo ya sin descuento",
+  "promo": "35% en latte natural, latte de vainilla, latte de olla y limonada cold brew. Ya no se ven el 30% en sándwich de pavo, el 20% en americano, ni el 30% en pedidos de $250 o Happy Hour",
   "latte": 95,
   "frappe": null
  },
@@ -91,7 +91,7 @@
   "competidor": "King's Court Coffee (Tijuana)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "sin datos",
-  "promo": "No apareció en la página 1 de la categoría de Tijuana; se conservan datos previos (40% en artículos seleccionados, visto el 22-nov)",
+  "promo": "Aparece en la categoría de Tijuana (Las Américas) sin descuento; antes 40% en artículos seleccionados (visto el 22-nov)",
   "latte": null,
   "frappe": null
  },
@@ -107,7 +107,7 @@
   "competidor": "Mondo Coffee Bar (Col. Madero, Av. Colombia)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "alto ($$$)",
-  "promo": "20% en Latte de Golden Cookie ($88), Mini Marshmallow ($100), Banana Cheesecake latte ($100) y Rosca de Reyes Nutella ($116). Terminó el 2x1 en Latte de Vainilla",
+  "promo": "20% en Banana Chai ($96), Mini Marshmallow ($100) y Latte de Golden Cookie ($88). Banana Cheesecake latte y Rosca de Reyes Nutella ya sin descuento",
   "latte": 105,
   "frappe": 140
  }
