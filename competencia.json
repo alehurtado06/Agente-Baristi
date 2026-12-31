@@ -3,7 +3,7 @@
   "competidor": "Baristi (tus precios promedio)",
   "zona": "Todas",
   "posicion": "tu cadena",
-  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): No apareció en la página 1 de la categoría el 27-dic; se conserva lo visto el 26-dic: Sin precios tachados; combos visibles: 'Posada Chai + Pay' $149 y 'Chocolate de Posada para dos' $169 (ambos dicen 'Solo por hoy'); además Combo Bagel $195 y Combo Pareja $239 (latte caliente $98, americano $74, latte sabor frío $125)",
+  "promo": "Pacífico: No apareció en la página 1 de la categoría de Rosarito (conservar datos anteriores: 'Ahorra $26 gastando +$259'); Rosarito (Tijuana): Visto el 30-dic: sin precios tachados; siguen publicados 'Posada Chai + Pay' $149 y 'Chocolate de Posada para dos' $169 (ambos dicen 'Solo por hoy'); además Combo Bagel $195, Combo Pareja $239 y Lunch Baristi $195 (latte caliente $98, americano $74, latte sabor frío $125)",
   "latte": null,
   "frappe": null
  },
@@ -19,7 +19,7 @@
   "competidor": "CAFFENIO (Floresta, Rosarito Libre, Jibarito)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "económico ($)",
-  "promo": "30% en Rockaccino (clásico y sabores), Kfreeze (y sabores) y brownie (Vista Río), más 20% de ahorro (hasta $95) en pedidos de $320 o más. Rosarito: la categoría muestra 30% en Floresta, Rosarito Libre y Kiosko Pabellón.",
+  "promo": "30% en Rockaccino (clásico y sabores), Kfreeze (y sabores) y brownie (Vista Río), más 20% de ahorro (hasta $95) en pedidos de $320 o más. Rosarito: la categoría muestra 30% en Floresta y Rosarito Libre, y 20% en pedidos de $320+ en Kiosko Pabellón.",
   "latte": 73,
   "frappe": 76
  },
@@ -27,7 +27,7 @@
   "competidor": "Starbucks (Camino Real, Vía Rápida, Terán)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "medio ($$)",
-  "promo": "2x1 (compra 1, obtén 1 sin costo) en Merry Latte (caliente y helado) y Frappuccinos Merry. 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Terminaron las bebidas a $59",
+  "promo": "Bebidas a $59 en Caramel Macchiato (caliente y helado), Caramel Frappuccino, Chip Frappuccino y Avellana Shaken Espresso. 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Ya no se ve el 2x1 en Merry",
   "latte": 94,
   "frappe": 109
  },
@@ -35,7 +35,7 @@
   "competidor": "Starbucks (Plaza Pacífico, Rosarito, Las Alondras)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "medio ($$)",
-  "promo": "2x1 (compra 1, obtén 1 sin costo) en Merry, Toffee Nut y Caramel Brulée (latte y Frappuccino; visto en Vía Rápida). 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Terminaron las bebidas a $59",
+  "promo": "Bebidas a $59: Merry (latte caliente/helado y Frappuccino), Toffee Nut (latte helado y Frappuccino), Caramel Macchiato, Caramel Frappuccino, Chip Frappuccino y Avellana Shaken (visto en Vía Rápida). 30% en Working Lunch ($118.30) y Pastel con Latte ($125.30); Latte Lunch $153.30. Terminó el 2x1; Caramel Brulée ya sin descuento",
   "latte": 94,
   "frappe": 109
  },
@@ -51,7 +51,7 @@
   "competidor": "Blue Luna (Pacífico, Santa Fe)",
   "zona": "Pacífico, Rosarito (Tijuana)",
   "posicion": "alto ($$$)",
-  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano. Ya no aparece el Combo Jueves. Categoría de Rosarito: Santa Fe 15%, Barcelona 25% (sin cambios: tienda cerrada al revisar)",
+  "promo": "'Ahorros exclusivos' en Pacífico: 15% en Latte Helado, Latte Grande, Sándwich de Pollo, Sándwich Americano y Limonada Cold Brew; 25% en combos Bagel/Pollo+Americano; Combo Miércoles $238 (antes $314, 24%); Nevoso 8%. Categoría de Rosarito: Santa Fe '$64 en artículos seleccionados', Barcelona 25%",
   "latte": 101,
   "frappe": 120
  },
@@ -59,7 +59,7 @@
   "competidor": "Nómada Coffee Crew",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "independiente",
-  "promo": "30% en latte natural (frío y caliente), latte de vainilla caliente, latte de butterscotch frío y chai de plátano",
+  "promo": "Sin descuentos visibles hoy (precio completo); terminó el 30% en latte natural, vainilla, butterscotch y chai de plátano",
   "latte": 80,
   "frappe": 140
  },
@@ -67,7 +67,7 @@
   "competidor": "Carlota's Cafe & Deli (Rosarito, Calle Ensenada)",
   "zona": "Rosarito (Tijuana), Pacífico",
   "posicion": "independiente",
-  "promo": "Sin descuentos visibles hoy (precio completo); antes 30% en artículos seleccionados (sin cambios: tienda cerrada al revisar)",
+  "promo": "Sin descuentos visibles hoy (precio completo); antes 30% en artículos seleccionados",
   "latte": 87.2,
   "frappe": 98.1
  },
@@ -83,7 +83,7 @@
   "competidor": "Náufrago Café (Leos Montoya)",
   "zona": "Macroplaza, Etu (Tijuana)",
   "posicion": "independiente",
-  "promo": "35% en latte natural, latte de vainilla, latte de olla y limonada cold brew. Ya no se ven el 30% en sándwich de pavo, el 20% en americano, ni el 30% en pedidos de $250 o Happy Hour",
+  "promo": "Sin descuentos visibles hoy (precio completo); terminó el 35% en latte natural, vainilla, olla y limonada cold brew",
   "latte": 95,
   "frappe": null
  },
@@ -91,7 +91,7 @@
   "competidor": "King's Court Coffee (Tijuana)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "sin datos",
-  "promo": "Aparece en la categoría de Tijuana (Las Américas) sin descuento; antes 40% en artículos seleccionados (visto el 22-nov)",
+  "promo": "30% en artículos seleccionados (Las Américas, visto en la categoría de Tijuana; menú sin revisar)",
   "latte": null,
   "frappe": null
  },
@@ -107,7 +107,7 @@
   "competidor": "Mondo Coffee Bar (Col. Madero, Av. Colombia)",
   "zona": "Etu (Tijuana), Macroplaza",
   "posicion": "alto ($$$)",
-  "promo": "20% en Banana Chai ($96), Mini Marshmallow ($100) y Latte de Golden Cookie ($88). Banana Cheesecake latte y Rosca de Reyes Nutella ya sin descuento",
+  "promo": "20% en Latte de Golden Cookie ($88), Rosca de Reyes Nutella ($120) y Tisana caliente ($80); 30% en pastel de 3 leches fresa ($115.50). Banana Chai y Mini Marshmallow ya no aparecen con descuento",
   "latte": 105,
   "frappe": 140
  }
